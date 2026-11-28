@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28 10:43 UTC",
-  "fingerprint": "0730f07d400b3d6e21dd7dff94585aad",
+  "updated_at": "2026-11-28 18:30 UTC",
+  "fingerprint": "a9f6835ca5a0c9c827612040ef39f167",
   "total": 1904,
   "working": 1726,
-  "in_grace_period": 20,
+  "in_grace_period": 25,
   "dead": 178,
   "hd_channels": 688,
   "languages": {
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 93,
+      "working": 92,
       "hd": 47
     },
     "Bhojpuri": {
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 48,
       "working": 46,
-      "hd": 19
+      "hd": 20
     },
     "Hindi": {
       "total": 745,
-      "working": 673,
-      "hd": 246
+      "working": 675,
+      "hd": 245
     },
     "Kannada": {
       "total": 72,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 191,
-      "working": 174,
+      "working": 173,
       "hd": 66
     },
     "Urdu": {
@@ -213,6 +213,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "BRK News (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/BRKNEWS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -730,6 +735,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
       "reason": "TimeoutError"
@@ -763,16 +773,6 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shiksha TV (720p)",
