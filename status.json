@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 23:54 UTC",
-  "fingerprint": "67795188094b776228564708a9764084",
-  "total": 1904,
+  "updated_at": "2026-11-29 04:40 UTC",
+  "fingerprint": "a43207e20f134335ee6e99505830e4a8",
+  "total": 1906,
   "working": 1722,
-  "in_grace_period": 12,
-  "dead": 182,
-  "hd_channels": 682,
+  "in_grace_period": 19,
+  "dead": 184,
+  "hd_channels": 683,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 91,
+      "working": 90,
       "hd": 45
     },
     "Bhojpuri": {
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 676,
-      "hd": 245
+      "working": 675,
+      "hd": 244
     },
     "Kannada": {
       "total": 72,
@@ -73,14 +73,14 @@
       "hd": 13
     },
     "Other": {
-      "total": 30,
-      "working": 22,
-      "hd": 14
+      "total": 32,
+      "working": 24,
+      "hd": 15
     },
     "Punjabi": {
       "total": 168,
       "working": 156,
-      "hd": 56
+      "hd": 57
     },
     "Santali": {
       "total": 2,
@@ -158,6 +158,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Apna Punjab TV (720p)",
+      "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Aradana TV (576p)",
@@ -818,6 +823,11 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sony Aath (1080p)",
+      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Sony Aath (576p)",
