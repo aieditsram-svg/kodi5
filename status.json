@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29 13:47 UTC",
-  "fingerprint": "61b7393fdd8bc3d58b38edf53f5e5eac",
+  "updated_at": "2026-11-29 21:29 UTC",
+  "fingerprint": "620157e28cc7830843e9fdfb74c3e4ef",
   "total": 1906,
-  "working": 1719,
-  "in_grace_period": 48,
-  "dead": 187,
-  "hd_channels": 682,
+  "working": 1718,
+  "in_grace_period": 40,
+  "dead": 188,
+  "hd_channels": 680,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 106,
       "working": 90,
-      "hd": 46
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 33,
@@ -44,8 +44,8 @@
     },
     "Kannada": {
       "total": 72,
-      "working": 66,
-      "hd": 29
+      "working": 65,
+      "hd": 28
     },
     "Konkani": {
       "total": 3,
@@ -163,6 +163,11 @@
       "name": "Aradana TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Ashwaveega News 24x7 (720p)",
+      "url": "https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -497,7 +502,7 @@
     {
       "name": "India News Punjab/Himachal (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "name": "INews (576p)",
