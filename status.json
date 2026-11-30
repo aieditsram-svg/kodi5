@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 02:52 UTC",
-  "fingerprint": "4b3335871ef2098ed1215e27264fbf09",
+  "updated_at": "2026-11-30 12:27 UTC",
+  "fingerprint": "3f40cfd78c9c2c9f1926bc2fac699886",
   "total": 1908,
-  "working": 1690,
-  "in_grace_period": 12,
-  "dead": 218,
-  "hd_channels": 683,
+  "working": 1696,
+  "in_grace_period": 36,
+  "dead": 212,
+  "hd_channels": 687,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 90,
-      "hd": 45
+      "working": 91,
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 129,
-      "hd": 55
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 646,
-      "hd": 243
+      "working": 647,
+      "hd": 244
     },
     "Kannada": {
       "total": 72,
@@ -49,13 +49,13 @@
     },
     "Konkani": {
       "total": 3,
-      "working": 2,
-      "hd": 1
+      "working": 3,
+      "hd": 2
     },
     "Malayalam": {
       "total": 151,
-      "working": 133,
-      "hd": 56
+      "working": 135,
+      "hd": 58
     },
     "Marathi": {
       "total": 46,
@@ -75,12 +75,12 @@
     "Other": {
       "total": 32,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 168,
-      "working": 152,
-      "hd": 56
+      "working": 153,
+      "hd": 57
     },
     "Santali": {
       "total": 2,
@@ -205,11 +205,6 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Movies (576p)",
       "url": "http://66.102.126.10:8000/play/a01n/index.m3u8",
       "reason": "URLError"
@@ -250,11 +245,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Bhakti Play (1080p)",
-      "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
@@ -277,11 +267,6 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "City Channel HD (1080p)",
-      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -475,11 +460,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Fast1 (576p)",
-      "url": "https://samitaorigin.tangotv.in/FAST1/SAMITAORIGIN/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "First India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H1STINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -610,6 +590,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Ishwar Bhakti TV (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Jaihind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8",
       "reason": "HTTP 403"
@@ -692,11 +677,6 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -800,11 +780,6 @@
       "reason": "URLError"
     },
     {
-      "name": "NM Media Channel HD (1080p)",
-      "url": "https://live.skystream.in/live/newmedia2924/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
@@ -855,11 +830,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "RDX Goa (720p) [Geo-blocked]",
-      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
-      "reason": "HTTP 401"
-    },
-    {
       "name": "Republic Bharat (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass",
       "reason": "RemoteDisconnected"
@@ -873,6 +843,11 @@
       "name": "Rupasi Bangla (576p)",
       "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Sadhna Plus News (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sadhna Plus News (576p)",
@@ -968,11 +943,6 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sony Aath (1080p)",
-      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Sony Aath (576p)",
