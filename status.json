@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29 21:29 UTC",
-  "fingerprint": "620157e28cc7830843e9fdfb74c3e4ef",
-  "total": 1906,
-  "working": 1718,
-  "in_grace_period": 40,
-  "dead": 188,
-  "hd_channels": 680,
+  "updated_at": "2026-11-30 02:52 UTC",
+  "fingerprint": "4b3335871ef2098ed1215e27264fbf09",
+  "total": 1908,
+  "working": 1690,
+  "in_grace_period": 12,
+  "dead": 218,
+  "hd_channels": 683,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -19,7 +19,7 @@
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 32,
+      "working": 31,
       "hd": 13
     },
     "Chhattisgarhi": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 129,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 674,
+      "working": 646,
       "hd": 243
     },
     "Kannada": {
@@ -53,9 +53,9 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 149,
-      "working": 131,
-      "hd": 54
+      "total": 151,
+      "working": 133,
+      "hd": 56
     },
     "Marathi": {
       "total": 46,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 168,
-      "working": 156,
+      "working": 152,
       "hd": 56
     },
     "Santali": {
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 191,
-      "working": 171,
+      "working": 173,
       "hd": 66
     },
     "Urdu": {
@@ -128,6 +128,16 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Aastha (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/565086134?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "ABP News (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -180,9 +190,24 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Bhojpuri (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (576p)",
@@ -190,9 +215,19 @@
       "reason": "URLError"
     },
     {
+      "name": "B4U Movies (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "B4U Music (576p)",
       "url": "http://66.102.126.10:8000/play/a01e/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "B4U Music (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/494430938?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "B4U Music (576p)",
@@ -255,6 +290,21 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Colors Cineplex Bollywood (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Colors Cineplex Superhits (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Colors Rishtey (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "CTVN AKD Plus (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCTVNAKDPLUS/index.m3u8",
       "reason": "HTTP 403"
@@ -266,8 +316,18 @@
     },
     {
       "name": "Dangal 2 (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/568470441?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "DD Manipur (576p)",
@@ -278,6 +338,21 @@
       "name": "DD Nagaland (576p)",
       "url": "https://fta.ektv.in/live/670/master.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "DD National (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "DD News (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/920088460?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "DD Punjabi (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "DD Punjabi (576p)",
@@ -400,6 +475,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Fast1 (576p)",
+      "url": "https://samitaorigin.tangotv.in/FAST1/SAMITAORIGIN/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "First India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H1STINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -415,6 +495,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Goldmines (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/863672695?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "Goldmines 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8",
       "reason": "HTTP 403"
@@ -423,6 +508,11 @@
       "name": "Goldmines Action (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Goldmines Bollywood (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "Goldmines Bollywood (576p)",
@@ -435,14 +525,29 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Goldmines Movies (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "Good News Today (720p)",
       "url": "https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8",
       "reason": "HTTP 404"
     },
     {
+      "name": "Good News Today (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1288881331?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "GTC News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGTCNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "GTC Punjabi (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/836075567?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "Guarantee News (576p)",
@@ -457,11 +562,6 @@
     {
       "name": "Harvest TV (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/HarvestTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Harvest USA (576p)",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -575,8 +675,28 @@
       "reason": "HTTP 400"
     },
     {
+      "name": "Manoranjan Grand (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1752367052?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Manoranjan Movies (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/509213855?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Manoranjan TV (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/889274687?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -705,16 +825,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Prime9 News (1080p)",
-      "url": "https://stream.ottlive.co.in/prime9news/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Prime9 News (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
-      "reason": "HTTP 504"
-    },
-    {
       "name": "PTC News (576p) [Geo-blocked]",
       "url": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "reason": "HTTP 403"
@@ -730,6 +840,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Q TV (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/359164420?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -743,6 +858,11 @@
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
+    },
+    {
+      "name": "Republic Bharat (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -860,14 +980,34 @@
       "reason": "URLError"
     },
     {
+      "name": "Sony Pal (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "Sony Sports Ten 2 (1080p)",
       "url": "http://103.16.24.4:8083/6.m3u8",
       "reason": "HTTP 404"
     },
     {
+      "name": "Sony Wah (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Star Utsav (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/894286890?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Star Utsav Movies (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "Starnet (480p)",
@@ -948,6 +1088,16 @@
       "name": "Travelxp Russia (1080p)",
       "url": "http://stream.mcquack.net/451/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "TV9 Bharatvarsh (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/581061846?profile=pass",
+      "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Unique TV (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass",
+      "reason": "RemoteDisconnected"
     },
     {
       "name": "Valam TV Dayro (576p)",
