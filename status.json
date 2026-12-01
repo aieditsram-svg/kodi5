@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01 02:54 UTC",
-  "fingerprint": "ac48ab8f4742bceedb894d8cdaa0fa70",
-  "total": 1842,
-  "working": 1681,
-  "in_grace_period": 17,
-  "dead": 161,
-  "hd_channels": 675,
+  "updated_at": "2026-12-01 20:07 UTC",
+  "fingerprint": "97ff67f90a40c743d3c5a8f1837068dd",
+  "total": 1844,
+  "working": 1682,
+  "in_grace_period": 49,
+  "dead": 162,
+  "hd_channels": 679,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 55
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 714,
-      "working": 638,
-      "hd": 238
+      "working": 637,
+      "hd": 239
     },
     "Kannada": {
       "total": 69,
@@ -53,9 +53,9 @@
       "hd": 2
     },
     "Malayalam": {
-      "total": 143,
-      "working": 133,
-      "hd": 56
+      "total": 145,
+      "working": 135,
+      "hd": 58
     },
     "Marathi": {
       "total": 45,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 55
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -357,7 +357,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Fast1 (576p)",
@@ -398,6 +398,11 @@
       "name": "Goldmines Bollywood",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/tracks-v2a1/mono.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Goldmines Movies (576p)",
+      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Good News Today (720p)",
