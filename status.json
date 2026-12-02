@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01 20:07 UTC",
-  "fingerprint": "97ff67f90a40c743d3c5a8f1837068dd",
-  "total": 1844,
-  "working": 1682,
-  "in_grace_period": 49,
+  "updated_at": "2026-12-02 16:05 UTC",
+  "fingerprint": "1b1c8be142b0e0bdee6a2ea05578f18a",
+  "total": 1840,
+  "working": 1678,
+  "in_grace_period": 96,
   "dead": 162,
-  "hd_channels": 679,
+  "hd_channels": 641,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,37 +30,37 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 52
     },
     "Gujarati": {
       "total": 48,
       "working": 46,
-      "hd": 20
+      "hd": 19
     },
     "Hindi": {
-      "total": 714,
-      "working": 637,
-      "hd": 239
+      "total": 713,
+      "working": 635,
+      "hd": 223
     },
     "Kannada": {
       "total": 69,
       "working": 64,
-      "hd": 27
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
-      "working": 3,
-      "hd": 2
+      "working": 2,
+      "hd": 1
     },
     "Malayalam": {
       "total": 145,
       "working": 135,
-      "hd": 58
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 31,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 56
+      "hd": 52
     },
     "Santali": {
       "total": 2,
@@ -89,13 +89,13 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 148,
-      "hd": 71
+      "working": 147,
+      "hd": 69
     },
     "Telugu": {
-      "total": 184,
+      "total": 181,
       "working": 169,
-      "hd": 62
+      "hd": 61
     },
     "Urdu": {
       "total": 21,
@@ -175,6 +175,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "B4U Movies (576p)",
       "url": "http://66.102.126.10:8000/play/a01n/index.m3u8",
       "reason": "URLError"
@@ -207,6 +212,11 @@
     {
       "name": "Bhagyam TV (576p) [Not 24/7]",
       "url": "https://bhagyam.iptv.pics/bhagyam/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Bhakti Play (1080p)",
+      "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -291,11 +301,6 @@
     },
     {
       "name": "ETV Cinema HD (1080p)",
-      "url": "https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ETV Cinema HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8",
       "reason": "HTTP 404"
     },
@@ -311,18 +316,8 @@
     },
     {
       "name": "ETV Plus HD (1080p)",
-      "url": "https://d12ee3o8yfkkhd.cloudfront.net/c6a4b411295f47f48c908d2ac0605bad/index.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "ETV Plus HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVPLUS/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "ETV Telangana (1080p)",
-      "url": "https://d37d7pfp7vjqhh.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_TS_H264_cloud_in/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "ETV Telangana (1080p)",
@@ -357,7 +352,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Fast1 (576p)",
@@ -625,6 +620,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "OM TV (576p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
@@ -663,6 +663,11 @@
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "RDX Goa (720p) [Geo-blocked]",
+      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+      "reason": "HTTP 401"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -858,11 +863,6 @@
       "name": "Win TV (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "YRF Music (1080p)",
-      "url": "https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Zee Bharat (576p)",
