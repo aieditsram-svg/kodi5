@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02 16:05 UTC",
-  "fingerprint": "1b1c8be142b0e0bdee6a2ea05578f18a",
-  "total": 1840,
-  "working": 1678,
-  "in_grace_period": 96,
-  "dead": 162,
-  "hd_channels": 641,
+  "updated_at": "2026-12-03 18:03 UTC",
+  "fingerprint": "0f28b66fd5e80505a69be71dc2c03821",
+  "total": 1841,
+  "working": 1674,
+  "in_grace_period": 26,
+  "dead": 167,
+  "hd_channels": 676,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 89,
-      "hd": 43
+      "working": 88,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,22 +30,22 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 52
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
       "working": 46,
-      "hd": 19
+      "hd": 20
     },
     "Hindi": {
       "total": 713,
-      "working": 635,
-      "hd": 223
+      "working": 630,
+      "hd": 236
     },
     "Kannada": {
       "total": 69,
-      "working": 64,
-      "hd": 25
+      "working": 63,
+      "hd": 27
     },
     "Konkani": {
       "total": 3,
@@ -53,14 +53,14 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 145,
-      "working": 135,
-      "hd": 53
+      "total": 146,
+      "working": 134,
+      "hd": 57
     },
     "Marathi": {
       "total": 45,
-      "working": 44,
-      "hd": 18
+      "working": 43,
+      "hd": 19
     },
     "Nepali": {
       "total": 6,
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 11
+      "hd": 12
     },
     "Other": {
       "total": 31,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 52
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -90,12 +90,12 @@
     "Tamil": {
       "total": 162,
       "working": 147,
-      "hd": 69
+      "hd": 71
     },
     "Telugu": {
       "total": 181,
-      "working": 169,
-      "hd": 61
+      "working": 168,
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -170,6 +170,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Kadak (1080p)",
+      "url": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
@@ -180,6 +185,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "B4U Movies (1080p)",
+      "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "B4U Movies (576p)",
       "url": "http://66.102.126.10:8000/play/a01n/index.m3u8",
       "reason": "URLError"
@@ -188,6 +198,11 @@
       "name": "B4U Movies (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Music (1080p)",
+      "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
@@ -352,7 +367,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
-      "reason": "URLError"
+      "reason": "TimeoutError"
     },
     {
       "name": "Fast1 (576p)",
@@ -610,6 +625,11 @@
       "reason": "URLError"
     },
     {
+      "name": "News 24 (576p)",
+      "url": "https://tvsen5.aynaott.com/News24/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -620,9 +640,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
-      "reason": "HTTP 403"
+      "name": "Nickelodeon",
+      "url": "http://103.148.210.190:8000/play/a0zu",
+      "reason": "URLError"
     },
     {
       "name": "Peace of Mind TV (576p)",
@@ -773,6 +793,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
