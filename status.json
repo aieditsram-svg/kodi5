@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03 18:03 UTC",
-  "fingerprint": "0f28b66fd5e80505a69be71dc2c03821",
-  "total": 1841,
-  "working": 1674,
-  "in_grace_period": 26,
-  "dead": 167,
-  "hd_channels": 676,
+  "updated_at": "2026-12-04 09:36 UTC",
+  "fingerprint": "051048a31b053ef5628ae0bb67f9f276",
+  "total": 1840,
+  "working": 1676,
+  "in_grace_period": 31,
+  "dead": 164,
+  "hd_channels": 672,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
+      "working": 89,
       "hd": 45
     },
     "Bhojpuri": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 55
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
@@ -38,8 +38,8 @@
       "hd": 20
     },
     "Hindi": {
-      "total": 713,
-      "working": 630,
+      "total": 712,
+      "working": 633,
       "hd": 236
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 134,
-      "hd": 57
+      "working": 132,
+      "hd": 56
     },
     "Marathi": {
       "total": 45,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 56
+      "hd": 55
     },
     "Santali": {
       "total": 2,
@@ -130,14 +130,14 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "All Time Movies (576p)",
-      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Anand Wari TV (576p)",
@@ -178,11 +178,6 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (1080p)",
@@ -243,6 +238,11 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Chintpurni Live (360p)",
@@ -625,11 +625,6 @@
       "reason": "URLError"
     },
     {
-      "name": "News 24 (576p)",
-      "url": "https://tvsen5.aynaott.com/News24/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -725,11 +720,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
       "reason": "TimeoutError"
@@ -748,16 +738,6 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -788,6 +768,11 @@
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sony Sports Ten 3 Hindi (1080p)",
+      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Spondon (1080p)",
