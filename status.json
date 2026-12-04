@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 09:36 UTC",
-  "fingerprint": "051048a31b053ef5628ae0bb67f9f276",
+  "updated_at": "2026-12-04 18:20 UTC",
+  "fingerprint": "3dd729402df2de03c4d953d1f9ca4351",
   "total": 1840,
-  "working": 1676,
-  "in_grace_period": 31,
-  "dead": 164,
-  "hd_channels": 672,
+  "working": 1673,
+  "in_grace_period": 24,
+  "dead": 167,
+  "hd_channels": 670,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,17 +30,17 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 53
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
-      "working": 46,
-      "hd": 20
+      "working": 45,
+      "hd": 19
     },
     "Hindi": {
       "total": 712,
       "working": 633,
-      "hd": 236
+      "hd": 234
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 132,
-      "hd": 56
+      "working": 131,
+      "hd": 55
     },
     "Marathi": {
       "total": 45,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 55
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 181,
-      "working": 168,
+      "working": 167,
       "hd": 63
     },
     "Urdu": {
@@ -123,6 +123,11 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "ABN Andhra Jyoti (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ABP News (576p)",
@@ -625,6 +630,11 @@
       "reason": "URLError"
     },
     {
+      "name": "News Capital Market (1080p)",
+      "url": "https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -862,6 +872,11 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "VCV (720p) [Not 24/7]",
+      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
