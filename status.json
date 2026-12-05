@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 17:47 UTC",
-  "fingerprint": "fcc21141dbed207cf0fe7fe34f5145d7",
+  "updated_at": "2026-12-05 23:29 UTC",
+  "fingerprint": "77b6a8d70133da8ebf8fdfa96ee7777e",
   "total": 1840,
-  "working": 1660,
+  "working": 1663,
   "in_grace_period": 23,
-  "dead": 180,
-  "hd_channels": 662,
+  "dead": 177,
+  "hd_channels": 657,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
-      "hd": 44
+      "working": 89,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
-      "hd": 55
+      "working": 126,
+      "hd": 52
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 628,
-      "hd": 234
+      "working": 632,
+      "hd": 233
     },
     "Kannada": {
       "total": 69,
@@ -183,11 +183,6 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (1080p)",
@@ -485,6 +480,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Indywood TV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "INews (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -588,6 +588,11 @@
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "MediBizTV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Mercy TV (576p)",
@@ -720,11 +725,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Q TV (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -780,11 +780,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
       "reason": "TimeoutError"
@@ -803,16 +798,6 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shree Hazur Sahibji (720p)",
