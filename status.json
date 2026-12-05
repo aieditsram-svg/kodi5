@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 18:20 UTC",
-  "fingerprint": "3dd729402df2de03c4d953d1f9ca4351",
+  "updated_at": "2026-12-05 01:05 UTC",
+  "fingerprint": "dd91d2b7d3580d5a466fb03d6a83c52f",
   "total": 1840,
-  "working": 1673,
-  "in_grace_period": 24,
-  "dead": 167,
-  "hd_channels": 670,
+  "working": 1667,
+  "in_grace_period": 19,
+  "dead": 173,
+  "hd_channels": 665,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 131,
-      "hd": 55
+      "working": 130,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 153,
-      "hd": 56
+      "working": 149,
+      "hd": 53
     },
     "Santali": {
       "total": 2,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 147,
-      "hd": 71
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 181,
@@ -450,6 +450,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Hebron TV (1080p)",
+      "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Hi Dost! (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8",
       "reason": "HTTP 403"
@@ -513,6 +518,11 @@
       "name": "Kairali Arabia (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Kalika TV (576p)",
+      "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Kanak News (576p)",
@@ -680,6 +690,21 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Punjabi Music HD (720p)",
+      "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Punjabi TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Punjabi TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -748,6 +773,11 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shree Hazur Sahibji (720p)",
+      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
