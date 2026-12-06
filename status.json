@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 13:29 UTC",
-  "fingerprint": "28b2aecd7ba1c0e8f0906f9433bbf915",
+  "updated_at": "2026-12-06 21:26 UTC",
+  "fingerprint": "9c64a4683a8d7f069743f9de500e3af0",
   "total": 1851,
-  "working": 1671,
-  "in_grace_period": 19,
-  "dead": 180,
-  "hd_channels": 662,
+  "working": 1666,
+  "in_grace_period": 12,
+  "dead": 185,
+  "hd_channels": 663,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 640,
-      "hd": 234
+      "working": 636,
+      "hd": 235
     },
     "Kannada": {
       "total": 69,
@@ -55,7 +55,7 @@
     "Malayalam": {
       "total": 146,
       "working": 130,
-      "hd": 54
+      "hd": 55
     },
     "Marathi": {
       "total": 45,
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 31,
-      "working": 24,
+      "working": 23,
       "hd": 14
     },
     "Punjabi": {
@@ -183,6 +183,11 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (1080p)",
@@ -635,6 +640,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (720p)",
+      "url": "https://network10.livebox.co.in/network10outhls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -668,6 +678,11 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "NewStar (576p)",
+      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "NewsX World (576p)",
@@ -803,6 +818,16 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shree Hazur Sahibji (720p)",
@@ -992,7 +1017,7 @@
     {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
