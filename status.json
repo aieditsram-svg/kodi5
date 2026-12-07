@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 21:26 UTC",
-  "fingerprint": "9c64a4683a8d7f069743f9de500e3af0",
-  "total": 1851,
+  "updated_at": "2026-12-07 02:45 UTC",
+  "fingerprint": "8d0651f628167e009e60defa3ac8c1e9",
+  "total": 1850,
   "working": 1666,
-  "in_grace_period": 12,
-  "dead": 185,
-  "hd_channels": 663,
+  "in_grace_period": 22,
+  "dead": 184,
+  "hd_channels": 659,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -38,8 +38,8 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 720,
-      "working": 636,
+      "total": 719,
+      "working": 637,
       "hd": 235
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 55
+      "working": 129,
+      "hd": 52
     },
     "Marathi": {
       "total": 45,
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 163,
       "working": 145,
-      "hd": 69
+      "hd": 68
     },
     "Telugu": {
       "total": 182,
@@ -133,11 +133,6 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -183,11 +178,6 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (1080p)",
@@ -452,7 +442,7 @@
     {
       "name": "Harvest USA (576p)",
       "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Hebron TV (1080p)",
@@ -645,6 +635,16 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -703,6 +703,11 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -820,16 +825,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shree Hazur Sahibji (720p)",
       "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
       "reason": "HTTP 404"
@@ -865,14 +860,14 @@
       "reason": "URLError"
     },
     {
-      "name": "Sony Sports Ten 3 Hindi (1080p)",
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1017,7 +1012,7 @@
     {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
