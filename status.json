@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 12:51 UTC",
-  "fingerprint": "9c50302e78dd8ce74c52ae710aacc742",
+  "updated_at": "2026-12-08 23:49 UTC",
+  "fingerprint": "d286362738f91713b43de499e672e336",
   "total": 1849,
-  "working": 1680,
-  "in_grace_period": 24,
-  "dead": 169,
-  "hd_channels": 671,
+  "working": 1675,
+  "in_grace_period": 47,
+  "dead": 174,
+  "hd_channels": 672,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 87,
-      "hd": 44
+      "working": 88,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 719,
       "working": 643,
-      "hd": 236
+      "hd": 239
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 132,
-      "hd": 56
+      "working": 131,
+      "hd": 55
     },
     "Marathi": {
       "total": 45,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 153,
+      "working": 148,
       "hd": 57
     },
     "Santali": {
@@ -233,11 +233,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -450,11 +445,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Hebron TV (1080p)",
-      "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Hi Dost! (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8",
       "reason": "HTTP 403"
@@ -545,6 +535,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Living India News (576p)",
+      "url": "https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Maha Punjabi (576p)",
+      "url": "https://fta.ektv.in/live/640/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mahaa Max (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8",
       "reason": "HTTP 403"
@@ -615,6 +615,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -623,6 +628,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "News 1st (576p)",
@@ -717,7 +727,7 @@
     {
       "name": "Rupasi Bangla (576p)",
       "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Sadhna Plus News (576p)",
@@ -835,9 +845,24 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Thanima (1080p)",
+      "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Thanthi TV (576p)",
@@ -895,11 +920,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "ZB Cartoon (1080p)",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Zee Bharat (576p)",
       "url": "https://fta.ektv.in/live/244/master.m3u8",
       "reason": "HTTP 404"
@@ -938,6 +958,11 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
