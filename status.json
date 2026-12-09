@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09 08:00 UTC",
-  "fingerprint": "03c9d5a5783a06129f48da6881d826be",
+  "updated_at": "2026-12-09 23:17 UTC",
+  "fingerprint": "051136287c1a5eeb476040870f368096",
   "total": 1850,
-  "working": 1670,
-  "in_grace_period": 19,
-  "dead": 180,
+  "working": 1672,
+  "in_grace_period": 9,
+  "dead": 178,
   "hd_channels": 670,
   "languages": {
     "Assamese": {
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
-      "hd": 44
+      "working": 87,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 640,
+      "working": 643,
       "hd": 239
     },
     "Kannada": {
       "total": 69,
       "working": 63,
-      "hd": 27
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 148,
-      "hd": 55
+      "hd": 57
     },
     "Santali": {
       "total": 2,
@@ -283,11 +283,6 @@
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -545,6 +540,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Khushboo Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -788,16 +788,6 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
