@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09 23:17 UTC",
-  "fingerprint": "051136287c1a5eeb476040870f368096",
-  "total": 1850,
-  "working": 1672,
-  "in_grace_period": 9,
-  "dead": 178,
-  "hd_channels": 670,
+  "updated_at": "2026-12-10 11:20 UTC",
+  "fingerprint": "da00752f7e98ac90ca9140afc22f9adf",
+  "total": 1846,
+  "working": 1673,
+  "in_grace_period": 39,
+  "dead": 173,
+  "hd_channels": 661,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,13 +14,13 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 87,
+      "working": 88,
       "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 12
+      "hd": 10
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -38,14 +38,14 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 719,
-      "working": 643,
-      "hd": 239
+      "total": 715,
+      "working": 644,
+      "hd": 236
     },
     "Kannada": {
       "total": 69,
       "working": 63,
-      "hd": 26
+      "hd": 27
     },
     "Konkani": {
       "total": 3,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 131,
-      "hd": 55
+      "working": 130,
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 30,
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 163,
       "working": 146,
-      "hd": 70
+      "hd": 68
     },
     "Telugu": {
       "total": 182,
@@ -135,11 +135,6 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -180,26 +175,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Kadak (1080p)",
-      "url": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Movies (1080p)",
-      "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "B4U Movies (576p)",
-      "url": "http://66.102.126.10:8000/play/a01n/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "B4U Movies (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
       "reason": "RemoteDisconnected"
@@ -232,7 +207,7 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 504"
     },
     {
       "name": "Bharat Samachar (576p)",
@@ -540,11 +515,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -552,7 +522,7 @@
     {
       "name": "Living India News (576p)",
       "url": "https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Maha Punjabi (576p)",
@@ -628,6 +598,11 @@
       "name": "Music India (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "N Vision (1080p)",
+      "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Namdhari (404p) [Not 24/7]",
@@ -825,9 +800,9 @@
       "reason": "URLError"
     },
     {
-      "name": "STV Haryana News (576p)",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-      "reason": "HTTP 404"
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -982,7 +957,7 @@
     {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
