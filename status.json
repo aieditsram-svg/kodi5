@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 04:31 UTC",
-  "fingerprint": "2928ace17c47e0c84e9225fd753e6275",
+  "updated_at": "2026-12-11 21:18 UTC",
+  "fingerprint": "b758b0e15b18f6e333d3d3d7e574bffd",
   "total": 1846,
   "working": 1673,
-  "in_grace_period": 17,
+  "in_grace_period": 22,
   "dead": 173,
   "hd_channels": 665,
   "languages": {
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 100,
       "working": 88,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 11
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -30,12 +30,12 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hindi": {
       "total": 715,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 130,
-      "hd": 53
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -70,12 +70,12 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 11
+      "hd": 12
     },
     "Other": {
       "total": 30,
-      "working": 22,
-      "hd": 13
+      "working": 21,
+      "hd": 12
     },
     "Punjabi": {
       "total": 161,
@@ -600,11 +600,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "N Vision (1080p)",
-      "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "Namdhari (404p) [Not 24/7]",
       "url": "https://namdhari.tv/live/sbs1.m3u8",
       "reason": "HTTP 404"
@@ -953,6 +948,11 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
