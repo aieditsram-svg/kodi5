@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10 11:20 UTC",
-  "fingerprint": "da00752f7e98ac90ca9140afc22f9adf",
+  "updated_at": "2026-12-11 04:31 UTC",
+  "fingerprint": "2928ace17c47e0c84e9225fd753e6275",
   "total": 1846,
   "working": 1673,
-  "in_grace_period": 39,
+  "in_grace_period": 17,
   "dead": 173,
-  "hd_channels": 661,
+  "hd_channels": 665,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 100,
       "working": 88,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 10
+      "hd": 11
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 53
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 715,
       "working": 644,
-      "hd": 236
+      "hd": 237
     },
     "Kannada": {
       "total": 69,
@@ -90,12 +90,12 @@
     "Tamil": {
       "total": 163,
       "working": 146,
-      "hd": 68
+      "hd": 70
     },
     "Telugu": {
       "total": 182,
       "working": 168,
-      "hd": 64
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -207,7 +207,7 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 504"
+      "reason": "HTTP 404"
     },
     {
       "name": "Bharat Samachar (576p)",
