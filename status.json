@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13 02:58 UTC",
-  "fingerprint": "d3b3123e7819d8ddfb3ea5bb062dd196",
+  "updated_at": "2026-12-13 17:07 UTC",
+  "fingerprint": "2a2e2f7daff7a25e160f79812a3d64a7",
   "total": 1832,
-  "working": 1664,
-  "in_grace_period": 15,
-  "dead": 168,
-  "hd_channels": 664,
+  "working": 1666,
+  "in_grace_period": 8,
+  "dead": 166,
+  "hd_channels": 665,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 12
+      "hd": 11
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 639,
-      "hd": 236
+      "working": 640,
+      "hd": 237
     },
     "Kannada": {
       "total": 68,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 132,
-      "hd": 55
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
       "total": 44,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 29,
-      "working": 22,
-      "hd": 13
+      "working": 23,
+      "hd": 14
     },
     "Punjabi": {
       "total": 160,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 144,
+      "working": 145,
       "hd": 69
     },
     "Telugu": {
@@ -153,11 +153,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -253,6 +248,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal 2 (576p)",
+      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Dangal TV (576p)",
@@ -650,6 +650,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -743,16 +748,6 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -923,11 +918,6 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Citi Channel Online (720p)",
-      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
