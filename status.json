@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13 17:07 UTC",
-  "fingerprint": "2a2e2f7daff7a25e160f79812a3d64a7",
+  "updated_at": "2026-12-14 07:01 UTC",
+  "fingerprint": "5ead63788d6e9ed6b38f414acc8120f3",
   "total": 1832,
   "working": 1666,
-  "in_grace_period": 8,
+  "in_grace_period": 28,
   "dead": 166,
-  "hd_channels": 665,
+  "hd_channels": 661,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 47,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hindi": {
       "total": 711,
       "working": 640,
-      "hd": 237
+      "hd": 236
     },
     "Kannada": {
       "total": 68,
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 160,
       "working": 145,
-      "hd": 69
+      "hd": 67
     },
     "Telugu": {
       "total": 179,
@@ -650,11 +650,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -783,6 +778,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
