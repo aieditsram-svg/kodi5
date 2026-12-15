@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14 07:01 UTC",
-  "fingerprint": "5ead63788d6e9ed6b38f414acc8120f3",
+  "updated_at": "2026-12-15 03:28 UTC",
+  "fingerprint": "ecc5d2e5eeaa85fbba1cd68bec065f8e",
   "total": 1832,
-  "working": 1666,
-  "in_grace_period": 28,
-  "dead": 166,
-  "hd_channels": 661,
+  "working": 1668,
+  "in_grace_period": 30,
+  "dead": 164,
+  "hd_channels": 664,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 11
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -35,17 +35,17 @@
     "Gujarati": {
       "total": 47,
       "working": 44,
-      "hd": 18
+      "hd": 19
     },
     "Hindi": {
       "total": 711,
-      "working": 640,
-      "hd": 236
+      "working": 642,
+      "hd": 237
     },
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 27
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 131,
-      "hd": 54
+      "working": 130,
+      "hd": 53
     },
     "Marathi": {
       "total": 44,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 145,
-      "hd": 67
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 179,
@@ -248,11 +248,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Dangal TV (576p)",
@@ -505,6 +500,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Kerala Today TV (1080p)",
+      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -580,11 +580,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "MNTV (1080p)",
-      "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MTV International (576p)",
       "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "reason": "HTTP 403"
@@ -603,11 +598,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1st (576p)",
