@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 03:28 UTC",
-  "fingerprint": "ecc5d2e5eeaa85fbba1cd68bec065f8e",
+  "updated_at": "2026-12-15 23:39 UTC",
+  "fingerprint": "ec93a0e044c972fae248d168aa6b7aed",
   "total": 1832,
-  "working": 1668,
-  "in_grace_period": 30,
-  "dead": 164,
-  "hd_channels": 664,
+  "working": 1669,
+  "in_grace_period": 56,
+  "dead": 163,
+  "hd_channels": 649,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -29,23 +29,23 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
-      "hd": 54
+      "working": 129,
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hindi": {
       "total": 711,
-      "working": 642,
-      "hd": 237
+      "working": 641,
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -55,12 +55,12 @@
     "Malayalam": {
       "total": 145,
       "working": 130,
-      "hd": 53
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
       "working": 43,
-      "hd": 19
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -90,12 +90,12 @@
     "Tamil": {
       "total": 160,
       "working": 146,
-      "hd": 70
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
-      "working": 162,
-      "hd": 62
+      "working": 163,
+      "hd": 60
     },
     "Urdu": {
       "total": 21,
@@ -233,11 +233,6 @@
       "name": "CVR English (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCVRNEWSENGLISH/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "CVR OM Spiritual (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Dangal 2 (576p)",
@@ -408,11 +403,6 @@
       "name": "Gujarat First (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGUJARATFIRST/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Harvest USA (576p)",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Hi Dost! (576p)",
@@ -628,6 +618,11 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "News State UP & UK (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSSTATEUPUK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "NewsX World (576p)",
