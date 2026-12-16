@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16 10:18 UTC",
-  "fingerprint": "e9378fd6c02d4e9b7d459c14afbd32e9",
+  "updated_at": "2026-12-16 19:57 UTC",
+  "fingerprint": "d15a7cd162a82cd6f8e0c47378eef417",
   "total": 1832,
-  "working": 1678,
-  "in_grace_period": 57,
-  "dead": 154,
-  "hd_channels": 648,
+  "working": 1635,
+  "in_grace_period": 23,
+  "dead": 197,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 87,
-      "hd": 44
+      "working": 86,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -29,22 +29,22 @@
     },
     "English": {
       "total": 140,
-      "working": 129,
+      "working": 128,
       "hd": 55
     },
     "Gujarati": {
       "total": 47,
-      "working": 44,
+      "working": 42,
       "hd": 18
     },
     "Hindi": {
       "total": 711,
-      "working": 649,
-      "hd": 234
+      "working": 638,
+      "hd": 233
     },
     "Kannada": {
       "total": 68,
-      "working": 63,
+      "working": 60,
       "hd": 25
     },
     "Konkani": {
@@ -54,12 +54,12 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 129,
-      "hd": 49
+      "working": 123,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
-      "working": 43,
+      "working": 40,
       "hd": 17
     },
     "Nepali": {
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 153,
-      "hd": 56
+      "working": 151,
+      "hd": 55
     },
     "Santali": {
       "total": 2,
@@ -89,17 +89,17 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 146,
+      "working": 139,
       "hd": 65
     },
     "Telugu": {
       "total": 179,
-      "working": 163,
+      "working": 157,
       "hd": 60
     },
     "Urdu": {
       "total": 21,
-      "working": 21,
+      "working": 19,
       "hd": 6
     }
   },
@@ -125,6 +125,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "24 News (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Aaj Tak (720p)",
       "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8",
       "reason": "HTTP 404"
@@ -140,8 +145,18 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "ABP Asmita (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Amrita TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlAMRITATV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -165,6 +180,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Ayush TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
@@ -180,6 +200,11 @@
       "reason": "HTTP 401"
     },
     {
+      "name": "Bansal News (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlBANSALNEWS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Bhagyam TV (576p) [Not 24/7]",
       "url": "https://bhagyam.iptv.pics/bhagyam/index.m3u8",
       "reason": "HTTP 404"
@@ -188,6 +213,11 @@
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Bharat Express (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Bharat Samachar (576p)",
@@ -200,6 +230,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "BSTV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlBSTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "CC NET (1080p)",
       "url": "https://live.skystream.in/live/ccnet7082/index.m3u8",
       "reason": "TimeoutError"
@@ -208,6 +243,11 @@
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Chardikla Time TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlCHARDIKALATIMETV/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Chintpurni Live (360p)",
@@ -235,6 +275,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "DD Sports (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Dharsan TV (720p)",
       "url": "https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8",
       "reason": "HTTP 403"
@@ -248,6 +293,11 @@
       "name": "Enterr 10 Bangla (576p)",
       "url": "http://103.165.93.31:8095/enter10Bangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Enterr 10 Bangla (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "ET Now (720p) [Geo-blocked]",
@@ -288,6 +338,11 @@
       "name": "ETV Telugu HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVHD/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Fakt Marathi (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "FashionTV (576p)",
@@ -355,6 +410,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Goodness TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlGOODNESSTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "GTC News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGTCNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -388,6 +448,11 @@
       "name": "HMTV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "HNN 24x7 (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "IBC 24 (576p)",
@@ -445,6 +510,11 @@
       "reason": "URLError"
     },
     {
+      "name": "K News India (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Kairali Arabia (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8",
       "reason": "HTTP 403"
@@ -475,6 +545,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Madha TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Maha Punjabi (576p)",
       "url": "https://fta.ektv.in/live/640/master.m3u8",
       "reason": "HTTP 404"
@@ -482,6 +557,11 @@
     {
       "name": "Mahaa Max (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Mahaa News (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlMAHAANEWS/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -493,6 +573,11 @@
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Mantavya News (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlMANTAVYA24X7NEWS/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Mastiii (576p) [Geo-blocked]",
@@ -510,6 +595,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Mazhavil Manorama HD (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
       "reason": "TimeoutError"
@@ -522,6 +612,11 @@
     {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Mojo TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -550,8 +645,23 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "News 7 Tamil (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS7TAMIL/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "News 11 (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS11BHARAT/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -590,8 +700,28 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Non Stop Bharat (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Only Bharat (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Peppers TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Powervision TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -610,6 +740,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Prime News (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPRIMENEWS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "PTC News (576p) [Geo-blocked]",
       "url": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "reason": "HTTP 403"
@@ -620,8 +755,28 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Punjabi TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Puthiya Thalaimurai (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Puthiya Thalaimurai (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Raj Musix Telugu (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -633,6 +788,11 @@
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
+    },
+    {
+      "name": "Reporter TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlREPORTERTV/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -665,9 +825,24 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Sakshi TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlSAKSHITV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Salaam TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlZEESALAM/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Marathi (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Sansad TV 1 HD (1080p)",
@@ -680,6 +855,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Sathiyam TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Shekinah TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHEKINAHTV/index.m3u8",
       "reason": "HTTP 403"
@@ -687,6 +867,11 @@
     {
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Shemaroo Marathi Bana (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -707,6 +892,11 @@
     {
       "name": "Siri Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSIRIKANNADA/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Siri Kannada All Time (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -770,6 +960,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Thanthi One (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Thanthi TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTHANTHITV/index.m3u8",
       "reason": "HTTP 403"
@@ -795,6 +990,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "TV5 Kannada (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "TV5 News (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlTV5NEWS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -808,6 +1013,11 @@
       "name": "VCV (720p) [Not 24/7]",
       "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Vissa TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Vistaar News (576p)",
@@ -857,6 +1067,11 @@
     {
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
     },
     {
