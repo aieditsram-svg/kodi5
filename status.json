@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 23:39 UTC",
-  "fingerprint": "ec93a0e044c972fae248d168aa6b7aed",
+  "updated_at": "2026-12-16 10:18 UTC",
+  "fingerprint": "e9378fd6c02d4e9b7d459c14afbd32e9",
   "total": 1832,
-  "working": 1669,
-  "in_grace_period": 56,
-  "dead": 163,
-  "hd_channels": 649,
+  "working": 1678,
+  "in_grace_period": 57,
+  "dead": 154,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,11 +15,11 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 31,
+      "working": 32,
       "hd": 12
     },
     "Chhattisgarhi": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 641,
+      "working": 649,
       "hd": 234
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 130,
-      "hd": 50
+      "working": 129,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 151,
+      "working": 153,
       "hd": 56
     },
     "Santali": {
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 160,
       "working": 146,
-      "hd": 66
+      "hd": 65
     },
     "Telugu": {
       "total": 179,
@@ -125,6 +125,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Aaj Tak (720p)",
+      "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
@@ -133,11 +138,6 @@
       "name": "ABN Andhra Jyoti (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "ABP News (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -165,19 +165,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Bhojpuri (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Music (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/494430938?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "B4U Music (576p)",
@@ -236,28 +226,13 @@
     },
     {
       "name": "Dangal 2 (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/568470441?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "DD Girnar (576p)",
       "url": "https://fta.ektv.in/live/368/master.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "DD News (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/920088460?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "Dharsan TV (720p)",
@@ -380,19 +355,9 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Good News Today (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1288881331?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
       "name": "GTC News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGTCNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "GTC Punjabi (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/836075567?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "Guarantee News (576p)",
@@ -438,6 +403,11 @@
       "name": "India News Punjab/Himachal (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "India Today (720p)",
+      "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "INews (576p)",
@@ -505,11 +475,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Living India News (576p)",
-      "url": "https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Maha Punjabi (576p)",
       "url": "https://fta.ektv.in/live/640/master.m3u8",
       "reason": "HTTP 404"
@@ -523,16 +488,6 @@
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
       "reason": "HTTP 400"
-    },
-    {
-      "name": "Manoranjan Grand (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1752367052?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/889274687?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -577,6 +532,11 @@
     {
       "name": "Music India (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "N Vision (1080p)",
+      "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -833,11 +793,6 @@
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
       "url": "https://deltatesttatasky.akamaized.net/out/i/968284.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "TV9 Bharatvarsh (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/581061846?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "Valam TV Dayro (576p)",
