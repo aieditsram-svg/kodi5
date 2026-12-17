@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 01:17 UTC",
-  "fingerprint": "25a3805f06bc9b2ba00744eb54c3b36f",
+  "updated_at": "2026-12-17 07:23 UTC",
+  "fingerprint": "30ac4019c88dd1e12e554c33327bec92",
   "total": 1832,
   "working": 1630,
-  "in_grace_period": 22,
+  "in_grace_period": 12,
   "dead": 202,
-  "hd_channels": 644,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
+      "working": 127,
       "hd": 55
     },
     "Gujarati": {
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 636,
-      "hd": 233
+      "working": 637,
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
@@ -107,7 +107,7 @@
     {
       "name": "6 TV Telugu (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "7S Music (360p)",
@@ -447,7 +447,7 @@
     {
       "name": "HMTV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "HNN 24x7 (576p)",
@@ -620,6 +620,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Mirror Now (720p)",
+      "url": "https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mojo TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
       "reason": "HTTP 403"
@@ -648,6 +653,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -888,16 +898,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
