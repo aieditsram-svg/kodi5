@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 07:23 UTC",
-  "fingerprint": "30ac4019c88dd1e12e554c33327bec92",
+  "updated_at": "2026-12-17 14:30 UTC",
+  "fingerprint": "25c770f5de8e7483825f3522067cedf2",
   "total": 1832,
-  "working": 1630,
-  "in_grace_period": 12,
-  "dead": 202,
-  "hd_channels": 646,
+  "working": 1632,
+  "in_grace_period": 19,
+  "dead": 200,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
-      "hd": 49
+      "working": 124,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
       "working": 40,
-      "hd": 17
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -572,7 +572,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -738,11 +738,6 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -938,11 +933,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
