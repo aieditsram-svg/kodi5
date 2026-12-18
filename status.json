@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18 18:49 UTC",
-  "fingerprint": "1477d1460779f63f22eba48563d1c21c",
+  "updated_at": "2026-12-18 22:29 UTC",
+  "fingerprint": "a8e4935d3a2d427a9464b1653d2d043c",
   "total": 1832,
-  "working": 1632,
-  "in_grace_period": 28,
-  "dead": 200,
-  "hd_channels": 647,
+  "working": 1629,
+  "in_grace_period": 16,
+  "dead": 203,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
       "working": 43,
-      "hd": 14
+      "hd": 13
     },
     "Bengali": {
       "total": 98,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 639,
-      "hd": 234
+      "working": 635,
+      "hd": 232
     },
     "Kannada": {
       "total": 68,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
-      "hd": 54
+      "working": 150,
+      "hd": 55
     },
     "Santali": {
       "total": 2,
@@ -245,11 +245,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Chardikla Time TV (1080p)",
-      "url": "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Chardikla Time TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHARDIKALATIMETV/index.m3u8",
       "reason": "HTTP 403"
@@ -273,6 +268,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "DD Arun Prabha (576p)",
+      "url": "https://fta.ektv.in/live/203/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -535,6 +535,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "KBC News (1080p)",
+      "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kerala Today TV (1080p)",
       "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
       "reason": "HTTP 404"
@@ -655,6 +660,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -732,7 +742,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -903,6 +913,11 @@
       "name": "Shubhsandesh TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHSANDESH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sindh TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Siri Kannada (576p)",
