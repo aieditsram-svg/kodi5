@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 14:07 UTC",
-  "fingerprint": "96c4bbbe3ecc0f16de6807498f94d001",
+  "updated_at": "2026-12-18 18:49 UTC",
+  "fingerprint": "1477d1460779f63f22eba48563d1c21c",
   "total": 1832,
-  "working": 1631,
-  "in_grace_period": 15,
-  "dead": 201,
-  "hd_channels": 646,
+  "working": 1632,
+  "in_grace_period": 28,
+  "dead": 200,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 638,
+      "working": 639,
       "hd": 234
     },
     "Kannada": {
@@ -49,8 +49,8 @@
     },
     "Konkani": {
       "total": 3,
-      "working": 2,
-      "hd": 1
+      "working": 3,
+      "hd": 2
     },
     "Malayalam": {
       "total": 145,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 150,
+      "working": 149,
       "hd": 54
     },
     "Santali": {
@@ -200,11 +200,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Bansal News (720p)",
-      "url": "https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8",
-      "reason": "HTTP 401"
-    },
-    {
       "name": "Bansal News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBANSALNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -247,6 +242,11 @@
     {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Chardikla Time TV (1080p)",
+      "url": "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -732,7 +732,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -798,11 +798,6 @@
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "RDX Goa (720p) [Geo-blocked]",
-      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
-      "reason": "HTTP 401"
     },
     {
       "name": "Reporter TV (576p)",
