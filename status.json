@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 01:49 UTC",
-  "fingerprint": "c98f4db219abf215de6684ae4c05dc52",
+  "updated_at": "2026-12-18 07:22 UTC",
+  "fingerprint": "aaa0d08f817745be465a487f144f9c50",
   "total": 1832,
-  "working": 1627,
-  "in_grace_period": 13,
-  "dead": 205,
+  "working": 1629,
+  "in_grace_period": 10,
+  "dead": 203,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -35,7 +35,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 18
+      "hd": 17
     },
     "Hindi": {
       "total": 711,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 121,
-      "hd": 48
+      "working": 122,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 136,
+      "working": 137,
       "hd": 64
     },
     "Telugu": {
@@ -168,11 +168,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -297,7 +292,7 @@
     {
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Enterr 10 Bangla (576p)",
@@ -752,7 +747,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1108,11 +1103,6 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Malabar Channel Live (720p)",
-      "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
