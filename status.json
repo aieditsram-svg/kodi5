@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 22:50 UTC",
-  "fingerprint": "9eb1a93ba2d5dd08381396285e961cb9",
+  "updated_at": "2026-12-18 01:49 UTC",
+  "fingerprint": "c98f4db219abf215de6684ae4c05dc52",
   "total": 1832,
-  "working": 1628,
-  "in_grace_period": 14,
-  "dead": 204,
-  "hd_channels": 645,
+  "working": 1627,
+  "in_grace_period": 13,
+  "dead": 205,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -19,7 +19,7 @@
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 32,
+      "working": 31,
       "hd": 12
     },
     "Chhattisgarhi": {
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 140,
-      "working": 126,
-      "hd": 54
+      "working": 127,
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 637,
-      "hd": 233
+      "working": 638,
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
-      "hd": 49
+      "working": 121,
+      "hd": 48
     },
     "Marathi": {
       "total": 44,
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 160,
       "working": 136,
-      "hd": 65
+      "hd": 64
     },
     "Telugu": {
       "total": 179,
@@ -188,6 +188,11 @@
       "name": "Ayush TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Bhojpuri (1080p)",
+      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -460,11 +465,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -582,7 +582,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -725,11 +725,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Only Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
       "reason": "HTTP 403"
@@ -753,6 +748,11 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -953,6 +953,11 @@
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "SVBC 2 (1080p)",
+      "url": "https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "SVBC 2 (576p)",
