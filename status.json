@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 06:53 UTC",
-  "fingerprint": "4bd7d8bdf46d55e985074d57054e432f",
+  "updated_at": "2026-12-19 12:50 UTC",
+  "fingerprint": "9f14b0215ec1fd82ff8eecd869e6de63",
   "total": 1833,
-  "working": 1629,
-  "in_grace_period": 23,
-  "dead": 204,
-  "hd_channels": 647,
+  "working": 1626,
+  "in_grace_period": 26,
+  "dead": 207,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 635,
-      "hd": 232
+      "working": 633,
+      "hd": 231
     },
     "Kannada": {
       "total": 68,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 150,
-      "hd": 55
+      "working": 149,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -273,6 +273,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal 2 (576p)",
+      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -487,7 +492,7 @@
     {
       "name": "INews (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "INews (576p)",
@@ -553,6 +558,11 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Knock Bhakti (1080p)",
+      "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Kolkata TV (576p)",
@@ -670,6 +680,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -742,7 +757,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
