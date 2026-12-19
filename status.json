@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18 22:29 UTC",
-  "fingerprint": "a8e4935d3a2d427a9464b1653d2d043c",
-  "total": 1832,
-  "working": 1629,
-  "in_grace_period": 16,
+  "updated_at": "2026-12-19 01:31 UTC",
+  "fingerprint": "3a54a6f8710ae07d71a8e5943b133ee7",
+  "total": 1833,
+  "working": 1630,
+  "in_grace_period": 13,
   "dead": 203,
-  "hd_channels": 645,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
       "working": 43,
-      "hd": 13
+      "hd": 14
     },
     "Bengali": {
       "total": 98,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 140,
-      "working": 127,
-      "hd": 55
+      "total": 141,
+      "working": 128,
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 635,
+      "working": 636,
       "hd": 232
     },
     "Kannada": {
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 179,
-      "working": 157,
-      "hd": 60
+      "working": 156,
+      "hd": 59
     },
     "Urdu": {
       "total": 21,
@@ -168,6 +168,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Anjali TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -658,11 +663,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
