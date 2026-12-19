@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 01:31 UTC",
-  "fingerprint": "3a54a6f8710ae07d71a8e5943b133ee7",
+  "updated_at": "2026-12-19 06:53 UTC",
+  "fingerprint": "4bd7d8bdf46d55e985074d57054e432f",
   "total": 1833,
-  "working": 1630,
-  "in_grace_period": 13,
-  "dead": 203,
-  "hd_channels": 646,
+  "working": 1629,
+  "in_grace_period": 23,
+  "dead": 204,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 636,
+      "working": 635,
       "hd": 232
     },
     "Kannada": {
@@ -49,8 +49,8 @@
     },
     "Konkani": {
       "total": 3,
-      "working": 3,
-      "hd": 2
+      "working": 2,
+      "hd": 1
     },
     "Malayalam": {
       "total": 145,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 179,
-      "working": 156,
-      "hd": 59
+      "working": 157,
+      "hd": 60
     },
     "Urdu": {
       "total": 21,
@@ -170,11 +170,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Anjali TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
@@ -203,6 +198,11 @@
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Bansal News (720p)",
+      "url": "https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8",
+      "reason": "HTTP 401"
     },
     {
       "name": "Bansal News (576p)",
@@ -742,7 +742,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -808,6 +808,11 @@
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "RDX Goa (720p) [Geo-blocked]",
+      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+      "reason": "HTTP 401"
     },
     {
       "name": "Reporter TV (576p)",
