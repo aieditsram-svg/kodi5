@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 13:41 UTC",
-  "fingerprint": "4fa1de4fdd92335d38d9658ae06f8433",
+  "updated_at": "2026-12-20 17:56 UTC",
+  "fingerprint": "2145dc63f7823ad8a05428a71f07b8e8",
   "total": 1834,
-  "working": 1619,
-  "in_grace_period": 16,
-  "dead": 215,
-  "hd_channels": 644,
+  "working": 1622,
+  "in_grace_period": 14,
+  "dead": 212,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 143,
-      "working": 129,
-      "hd": 55
+      "working": 130,
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 713,
       "working": 629,
-      "hd": 231
+      "hd": 229
     },
     "Kannada": {
       "total": 68,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 147,
+      "working": 149,
       "hd": 54
     },
     "Santali": {
@@ -113,6 +113,11 @@
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "7X Music (360p)",
+      "url": "https://cdn2.in/7xPunjabihls/live.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "9X Jalwa (576p)",
@@ -230,6 +235,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
@@ -238,11 +248,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -690,11 +695,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -767,7 +767,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -980,6 +980,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Steelbird Music (720p) [Not 24/7]",
+      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Sun Surya HD (1080p)",
       "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
       "reason": "HTTP 403"
@@ -1017,16 +1022,6 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1155,19 +1150,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "NDTV India (576p)",
-      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "Disney International HD (1080p)",
-      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
