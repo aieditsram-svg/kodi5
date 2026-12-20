@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 01:56 UTC",
-  "fingerprint": "110340a5eabf7a2c74e7b0cdb63f1c58",
+  "updated_at": "2026-12-20 07:31 UTC",
+  "fingerprint": "10441892786b5f106030a85886594539",
   "total": 1834,
-  "working": 1619,
-  "in_grace_period": 18,
-  "dead": 215,
-  "hd_channels": 640,
+  "working": 1622,
+  "in_grace_period": 14,
+  "dead": 212,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 85,
-      "hd": 43
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 18
     },
     "Hindi": {
       "total": 712,
-      "working": 632,
-      "hd": 230
+      "working": 631,
+      "hd": 231
     },
     "Kannada": {
       "total": 68,
@@ -60,7 +60,7 @@
     "Marathi": {
       "total": 44,
       "working": 40,
-      "hd": 18
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 29,
-      "working": 22,
-      "hd": 13
+      "working": 23,
+      "hd": 14
     },
     "Punjabi": {
       "total": 160,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 137,
-      "hd": 64
+      "working": 139,
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
@@ -238,6 +238,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -535,11 +540,6 @@
       "reason": "URLError"
     },
     {
-      "name": "K7 Keralam Channel (1080p)",
-      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "K News India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -562,11 +562,6 @@
     {
       "name": "KBC News (1080p)",
       "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "KBP Times (1080p)",
-      "url": "https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -820,11 +815,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Raj Musix Tamil (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Raj Musix Telugu (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
@@ -832,11 +822,6 @@
     {
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Raj TV (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -980,11 +965,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Sony Aath (1080p)",
-      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
@@ -1018,6 +998,11 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Taaza TV (576p)",
+      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
