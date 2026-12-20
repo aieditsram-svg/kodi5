@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 07:31 UTC",
-  "fingerprint": "10441892786b5f106030a85886594539",
+  "updated_at": "2026-12-20 13:41 UTC",
+  "fingerprint": "4fa1de4fdd92335d38d9658ae06f8433",
   "total": 1834,
-  "working": 1622,
-  "in_grace_period": 14,
-  "dead": 212,
-  "hd_channels": 646,
+  "working": 1619,
+  "in_grace_period": 16,
+  "dead": 215,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 142,
+      "total": 143,
       "working": 129,
-      "hd": 56
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
@@ -38,8 +38,8 @@
       "hd": 18
     },
     "Hindi": {
-      "total": 712,
-      "working": 631,
+      "total": 713,
+      "working": 629,
       "hd": 231
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
+      "working": 123,
       "hd": 50
     },
     "Marathi": {
@@ -73,9 +73,9 @@
       "hd": 12
     },
     "Other": {
-      "total": 29,
-      "working": 23,
-      "hd": 14
+      "total": 26,
+      "working": 20,
+      "hd": 12
     },
     "Punjabi": {
       "total": 160,
@@ -93,9 +93,9 @@
       "hd": 66
     },
     "Telugu": {
-      "total": 179,
-      "working": 157,
-      "hd": 60
+      "total": 180,
+      "working": 158,
+      "hd": 61
     },
     "Urdu": {
       "total": 21,
@@ -265,11 +265,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Chardikla Time TV (1080p)",
-      "url": "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Chardikla Time TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHARDIKALATIMETV/index.m3u8",
       "reason": "HTTP 403"
@@ -293,6 +288,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -690,6 +690,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -1016,6 +1021,11 @@
     },
     {
       "name": "Tabbar Hits (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
       "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
@@ -1085,11 +1095,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Vision (576p)",
-      "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Vissa TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
       "reason": "HTTP 403"
@@ -1150,9 +1155,19 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "NDTV India (576p)",
+      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Disney International HD (1080p)",
+      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
