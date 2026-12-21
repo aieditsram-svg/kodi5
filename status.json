@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21 05:56 UTC",
-  "fingerprint": "caba249128243bd2a44b8c24155e81f8",
+  "updated_at": "2026-12-21 14:02 UTC",
+  "fingerprint": "8ac48ab6cfedc870ea93425c7dee7d8d",
   "total": 1834,
-  "working": 1621,
-  "in_grace_period": 14,
-  "dead": 213,
-  "hd_channels": 644,
+  "working": 1625,
+  "in_grace_period": 36,
+  "dead": 209,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 85,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 129,
-      "hd": 56
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 628,
-      "hd": 230
+      "working": 632,
+      "hd": 233
     },
     "Kannada": {
       "total": 68,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 160,
       "working": 149,
-      "hd": 53
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -200,16 +200,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Movies (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "B4U Movies (576p)",
-      "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -232,11 +222,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -295,6 +280,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
       "reason": "HTTP 404"
@@ -302,11 +292,6 @@
     {
       "name": "DD Girnar (576p)",
       "url": "https://fta.ektv.in/live/368/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "DD Kashir (576p)",
-      "url": "https://fta.ektv.in/live/248/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -607,7 +592,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -767,7 +752,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -798,11 +783,6 @@
       "name": "PTC News (576p) [Geo-blocked]",
       "url": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Public First (576p)",
-      "url": "https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Public Music (576p)",
