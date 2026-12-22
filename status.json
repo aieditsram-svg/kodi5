@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 03:09 UTC",
-  "fingerprint": "a993b652aa05ddf80bff9760acf6c325",
+  "updated_at": "2026-12-22 10:03 UTC",
+  "fingerprint": "bdc5c019baaafe6fdf93bf8ddef431d0",
   "total": 1834,
   "working": 1602,
-  "in_grace_period": 12,
+  "in_grace_period": 5,
   "dead": 232,
-  "hd_channels": 645,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 130,
-      "hd": 57
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 618,
+      "working": 617,
       "hd": 232
     },
     "Kannada": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
-      "hd": 65
+      "working": 139,
+      "hd": 66
     },
     "Telugu": {
       "total": 180,
@@ -180,6 +180,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -207,7 +212,7 @@
     {
       "name": "Asianet Cinema (576p)",
       "url": "https://b-tr1.planetcast.in/asianet/master.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 401"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -237,12 +242,12 @@
     {
       "name": "B4U Kadak (576p)",
       "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Bansal News (720p)",
@@ -277,7 +282,7 @@
     {
       "name": "Bharat Samachar (576p)",
       "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "BRK News (576p)",
@@ -327,12 +332,12 @@
     {
       "name": "Dangal 2 (576p)",
       "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Dangal TV (576p)",
       "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -482,7 +487,7 @@
     {
       "name": "Goldmines Movies (576p)",
       "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Good News Today (720p)",
@@ -585,11 +590,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Joy TV (1080p)",
-      "url": "https://ktismaservers.in:3412/live/joytvlive.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Joy TV (576p)",
       "url": "https://joy.inet.moe/live/joytv/index.m3u8",
       "reason": "URLError"
@@ -687,7 +687,7 @@
     {
       "name": "Mastiii (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Mathrubhumi News (240p)",
@@ -737,7 +737,7 @@
     {
       "name": "Music India (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "N Vision (1080p)",
@@ -840,11 +840,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -873,6 +868,11 @@
       "name": "PTC News (576p) [Geo-blocked]",
       "url": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Public First (576p)",
+      "url": "https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Public Music (576p)",
@@ -1000,11 +1000,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shalom (576p)",
-      "url": "https://b-tr1.planetcast.in/ShalomGlobal/master.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Shekinah TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHEKINAHTV/index.m3u8",
       "reason": "HTTP 403"
@@ -1022,7 +1017,7 @@
     {
       "name": "Shemaroo TV (576p)",
       "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Shemaroo TV (576p)",
@@ -1085,6 +1080,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -1107,7 +1107,7 @@
     {
       "name": "Taaza TV (576p)",
       "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Taaza TV (576p)",
