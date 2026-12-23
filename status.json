@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 22:20 UTC",
-  "fingerprint": "d6eed6e885d4895aa0883837a9e174b5",
-  "total": 1834,
-  "working": 1618,
-  "in_grace_period": 21,
-  "dead": 216,
-  "hd_channels": 643,
+  "updated_at": "2026-12-23 02:37 UTC",
+  "fingerprint": "e4475ce29a829ef1a6e7c3e87c62d80d",
+  "total": 1833,
+  "working": 1613,
+  "in_grace_period": 14,
+  "dead": 220,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -18,7 +18,7 @@
       "hd": 42
     },
     "Bhojpuri": {
-      "total": 33,
+      "total": 32,
       "working": 31,
       "hd": 12
     },
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 629,
+      "working": 628,
       "hd": 231
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
+      "working": 121,
       "hd": 51
     },
     "Marathi": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 148,
+      "working": 146,
       "hd": 54
     },
     "Santali": {
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 180,
-      "working": 158,
-      "hd": 60
+      "working": 157,
+      "hd": 61
     },
     "Urdu": {
       "total": 21,
@@ -157,7 +157,7 @@
     {
       "name": "Aaj Tak (720p)",
       "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8",
-      "reason": "not a valid HLS manifest"
+      "reason": "HTTP 404"
     },
     {
       "name": "Aakaash Aath (576p)",
@@ -218,11 +218,6 @@
       "name": "Ayush TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Bhojpuri (1080p)",
-      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -665,6 +660,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Metro TV (1080p)",
+      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
@@ -692,6 +692,16 @@
     {
       "name": "N Vision (1080p)",
       "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Namdhari TV (576p)",
+      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -920,6 +930,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shalom (576p)",
+      "url": "https://b-tr1.planetcast.in/ShalomGlobal/master.m3u8",
+      "reason": "HTTP 401"
+    },
+    {
       "name": "Shekinah TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHEKINAHTV/index.m3u8",
       "reason": "HTTP 403"
@@ -936,12 +951,12 @@
     },
     {
       "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8",
       "reason": "HTTP 404"
     },
     {
       "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "url": "https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1078,6 +1093,11 @@
       "name": "TNP News (1080p)",
       "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "TNP News (1080p)",
+      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
