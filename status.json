@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 15:11 UTC",
-  "fingerprint": "a87674dee324187ad5152aaeb13598d6",
+  "updated_at": "2026-12-24 20:38 UTC",
+  "fingerprint": "1856e36ba6721617c1c0549aee9faed3",
   "total": 1835,
-  "working": 1620,
-  "in_grace_period": 13,
-  "dead": 215,
-  "hd_channels": 645,
+  "working": 1621,
+  "in_grace_period": 15,
+  "dead": 214,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -30,7 +30,7 @@
     "English": {
       "total": 145,
       "working": 131,
-      "hd": 57
+      "hd": 58
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 633,
-      "hd": 233
+      "working": 634,
+      "hd": 232
     },
     "Kannada": {
       "total": 70,
@@ -490,6 +490,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Ind 24 (720p)",
+      "url": "https://livestream.jswk.online/ind24/live/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -933,16 +938,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
