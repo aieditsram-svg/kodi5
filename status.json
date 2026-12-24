@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 21:28 UTC",
-  "fingerprint": "7bc6bfd89adb926384f3b70355eda9b9",
+  "updated_at": "2026-12-24 01:42 UTC",
+  "fingerprint": "edc2369a8fcdc56fbbddef9829793c9a",
   "total": 1835,
-  "working": 1619,
-  "in_grace_period": 18,
-  "dead": 216,
-  "hd_channels": 645,
+  "working": 1617,
+  "in_grace_period": 23,
+  "dead": 218,
+  "hd_channels": 641,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 86,
-      "hd": 43
+      "hd": 42
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,17 +29,17 @@
     },
     "English": {
       "total": 145,
-      "working": 132,
+      "working": 130,
       "hd": 57
     },
     "Gujarati": {
       "total": 47,
-      "working": 43,
+      "working": 42,
       "hd": 17
     },
     "Hindi": {
       "total": 715,
-      "working": 634,
+      "working": 636,
       "hd": 234
     },
     "Kannada": {
@@ -60,7 +60,7 @@
     "Marathi": {
       "total": 45,
       "working": 40,
-      "hd": 17
+      "hd": 16
     },
     "Nepali": {
       "total": 6,
@@ -89,17 +89,17 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 141,
+      "working": 140,
       "hd": 67
     },
     "Telugu": {
       "total": 182,
-      "working": 161,
-      "hd": 63
+      "working": 160,
+      "hd": 61
     },
     "Urdu": {
       "total": 21,
-      "working": 19,
+      "working": 18,
       "hd": 6
     }
   },
@@ -108,6 +108,11 @@
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "9 Plus News (1080p)",
+      "url": "https://stream.ottlive.co.in/9plusnews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "9X Jalwa (1080p)",
@@ -245,14 +250,14 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
-      "reason": "HTTP 403"
+      "name": "Bharat Express (480p)",
+      "url": "https://stream1.livebox.co.in/VCAREhls/live.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
+      "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "BRK News (576p)",
@@ -580,6 +585,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Laxmi TV Gujarati (576p)",
+      "url": "http://27.124.71.27/Sun_Bangla/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Madha TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8",
       "reason": "HTTP 403"
@@ -607,11 +617,6 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -663,6 +668,11 @@
       "name": "Mojo TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Movies Now HD (576p)",
+      "url": "http://27.124.71.27/Movies_Now/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "MTV International (576p)",
