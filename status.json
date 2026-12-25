@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 07:01 UTC",
-  "fingerprint": "3be63153d8629b4120db39cbe188e76f",
-  "total": 1835,
-  "working": 1615,
-  "in_grace_period": 14,
-  "dead": 220,
-  "hd_channels": 644,
+  "updated_at": "2026-12-25 14:39 UTC",
+  "fingerprint": "09e42ed30bfa2bf256a7a014f1d0f1ad",
+  "total": 1837,
+  "working": 1620,
+  "in_grace_period": 16,
+  "dead": 217,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 85,
+      "working": 86,
       "hd": 44
     },
     "Bhojpuri": {
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 145,
-      "working": 130,
-      "hd": 58
+      "total": 147,
+      "working": 132,
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -38,9 +38,9 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 715,
-      "working": 633,
-      "hd": 232
+      "total": 717,
+      "working": 636,
+      "hd": 233
     },
     "Kannada": {
       "total": 70,
@@ -75,12 +75,12 @@
     "Other": {
       "total": 26,
       "working": 20,
-      "hd": 12
+      "hd": 11
     },
     "Punjabi": {
       "total": 160,
       "working": 148,
-      "hd": 54
+      "hd": 53
     },
     "Santali": {
       "total": 2,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 139,
+      "working": 140,
       "hd": 67
     },
     "Telugu": {
@@ -177,7 +177,7 @@
     {
       "name": "AJ Net News (576p)",
       "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -198,11 +198,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -263,11 +258,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -580,11 +570,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Kannur Vision (1080p)",
-      "url": "https://stream.logichost.in/kannurvision/live/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Kappa TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAPPATV/index.m3u8",
       "reason": "HTTP 403"
@@ -642,11 +627,6 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -730,6 +710,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -798,6 +783,11 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Powervision TV (576p)",
@@ -928,11 +918,6 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
