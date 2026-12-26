@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 20:27 UTC",
-  "fingerprint": "514df44a00bd5d8750bff97390ca3dd1",
+  "updated_at": "2026-12-26 23:53 UTC",
+  "fingerprint": "c6d984cf8e5a3707b94d893ddbf0ba3f",
   "total": 1837,
-  "working": 1622,
-  "in_grace_period": 20,
-  "dead": 215,
+  "working": 1620,
+  "in_grace_period": 24,
+  "dead": 217,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 637,
+      "working": 636,
       "hd": 233
     },
     "Kannada": {
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 139,
+      "working": 138,
       "hd": 67
     },
     "Telugu": {
@@ -310,6 +310,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
       "reason": "HTTP 404"
@@ -493,6 +498,11 @@
       "name": "HNN 24x7 (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Hosanna TV (720p)",
+      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "IBC 24 (576p)",
