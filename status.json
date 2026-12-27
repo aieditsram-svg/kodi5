@@ -1,106 +1,21 @@
 {
-  "updated_at": "2026-12-27 09:57 UTC",
-  "fingerprint": "7816f370a0bd417e517812738389c1a6",
-  "total": 1842,
-  "working": 1623,
-  "in_grace_period": 11,
-  "dead": 219,
-  "hd_channels": 647,
+  "updated_at": "2026-12-27 16:47 UTC",
+  "fingerprint": "f573dbc91b39932b6bda56f9a4660345",
+  "total": 1840,
+  "working": 1622,
+  "in_grace_period": 8,
+  "dead": 218,
+  "hd_channels": 646,
   "languages": {
-    "Assamese": {
-      "total": 44,
-      "working": 43,
-      "hd": 14
-    },
-    "Bengali": {
-      "total": 101,
-      "working": 87,
-      "hd": 44
-    },
-    "Bhojpuri": {
-      "total": 32,
-      "working": 31,
-      "hd": 12
-    },
-    "Chhattisgarhi": {
-      "total": 4,
-      "working": 4,
-      "hd": 1
-    },
-    "English": {
-      "total": 147,
-      "working": 132,
-      "hd": 59
-    },
-    "Gujarati": {
-      "total": 47,
-      "working": 42,
-      "hd": 17
-    },
-    "Hindi": {
-      "total": 720,
-      "working": 635,
-      "hd": 233
-    },
-    "Kannada": {
-      "total": 70,
-      "working": 62,
-      "hd": 26
-    },
-    "Konkani": {
-      "total": 3,
-      "working": 2,
-      "hd": 1
-    },
-    "Malayalam": {
-      "total": 147,
-      "working": 124,
-      "hd": 52
-    },
-    "Marathi": {
-      "total": 46,
-      "working": 41,
-      "hd": 18
-    },
-    "Nepali": {
-      "total": 6,
-      "working": 6,
-      "hd": 3
-    },
-    "Odia": {
-      "total": 33,
-      "working": 29,
-      "hd": 12
-    },
     "Other": {
-      "total": 26,
-      "working": 20,
-      "hd": 12
-    },
-    "Punjabi": {
-      "total": 160,
-      "working": 148,
-      "hd": 54
-    },
-    "Santali": {
-      "total": 2,
-      "working": 2,
-      "hd": 1
-    },
-    "Tamil": {
-      "total": 162,
-      "working": 140,
-      "hd": 67
+      "total": 1771,
+      "working": 1557,
+      "hd": 598
     },
     "Telugu": {
-      "total": 182,
-      "working": 160,
-      "hd": 62
-    },
-    "Urdu": {
-      "total": 21,
-      "working": 18,
-      "hd": 6
+      "total": 69,
+      "working": 65,
+      "hd": 48
     }
   },
   "dead_channels": [
@@ -312,11 +227,6 @@
     {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "DD Kashir (576p)",
-      "url": "https://fta.ektv.in/live/248/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -590,6 +500,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Khushboo Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Knock Bhakti (1080p)",
       "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
       "reason": "URLError"
@@ -632,11 +547,6 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -725,6 +635,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -752,6 +667,11 @@
     {
       "name": "News 24 (720p)",
       "url": "https://vidcdn.vidgyor.com/news24-origin/liveabr/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "News 24 (576p)",
+      "url": "https://tvsen5.aynaott.com/News24/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1188,16 +1108,6 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Asianet News Telugu Ⓨ",
-      "url": "https://www.youtube.com/@AsianetNewsTelugu/live",
-      "reason": "returned HTML page"
-    },
-    {
-      "name": "News18 Telugu Ⓨ",
-      "url": "https://www.youtube.com/@News18Telugu/live",
-      "reason": "returned HTML page"
     }
   ]
 }
