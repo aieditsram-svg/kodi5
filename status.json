@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 23:53 UTC",
-  "fingerprint": "c6d984cf8e5a3707b94d893ddbf0ba3f",
-  "total": 1837,
-  "working": 1620,
-  "in_grace_period": 24,
-  "dead": 217,
-  "hd_channels": 644,
+  "updated_at": "2026-12-27 02:59 UTC",
+  "fingerprint": "91c2a645b8ec9c99f45d8a2ee9e4f587",
+  "total": 1842,
+  "working": 1623,
+  "in_grace_period": 13,
+  "dead": 219,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -13,9 +13,9 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 100,
-      "working": 87,
-      "hd": 45
+      "total": 101,
+      "working": 88,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,17 +29,17 @@
     },
     "English": {
       "total": 147,
-      "working": 133,
+      "working": 132,
       "hd": 59
     },
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 17
     },
     "Hindi": {
-      "total": 717,
-      "working": 636,
+      "total": 720,
+      "working": 639,
       "hd": 233
     },
     "Kannada": {
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 122,
-      "hd": 50
+      "working": 121,
+      "hd": 49
     },
     "Marathi": {
-      "total": 45,
-      "working": 40,
-      "hd": 17
+      "total": 46,
+      "working": 41,
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 26,
-      "working": 20,
-      "hd": 12
+      "working": 18,
+      "hd": 11
     },
     "Punjabi": {
       "total": 160,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 138,
+      "working": 140,
       "hd": 67
     },
     "Telugu": {
@@ -99,7 +99,7 @@
     },
     "Urdu": {
       "total": 21,
-      "working": 19,
+      "working": 18,
       "hd": 6
     }
   },
@@ -188,11 +188,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -295,6 +290,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "CTVN AKD Plus (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCTVNAKDPLUS/index.m3u8",
       "reason": "HTTP 403"
@@ -308,11 +308,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -500,11 +495,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Hosanna TV (720p)",
-      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -640,6 +630,11 @@
       "reason": "HTTP 400"
     },
     {
+      "name": "Malappuram Cable Vision (1080p)",
+      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
       "reason": "HTTP 404"
@@ -728,6 +723,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network Payyanur (576p)",
+      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -1035,6 +1035,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "SVBC 4 (576p)",
+      "url": "https://fta.ektv.in/live/621/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Swadesh News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSWADESHNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -1127,6 +1132,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zainabia Channel",
+      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
