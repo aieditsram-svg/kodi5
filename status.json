@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 00:58 UTC",
-  "fingerprint": "067851dd9aee9e6bce8d61d57f5d5b5b",
+  "updated_at": "2026-12-28 07:45 UTC",
+  "fingerprint": "68e484fb64dd7e60155225c930bb8f55",
   "total": 1835,
-  "working": 1622,
-  "in_grace_period": 22,
-  "dead": 213,
-  "hd_channels": 644,
+  "working": 1625,
+  "in_grace_period": 16,
+  "dead": 210,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 634,
-      "hd": 231
+      "working": 638,
+      "hd": 234
     },
     "Kannada": {
       "total": 70,
@@ -54,12 +54,12 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 125,
+      "working": 124,
       "hd": 53
     },
     "Marathi": {
       "total": 45,
-      "working": 40,
+      "working": 41,
       "hd": 17
     },
     "Nepali": {
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 26,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 148,
+      "working": 147,
       "hd": 54
     },
     "Santali": {
@@ -115,34 +115,14 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "9X Jalwa (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "9X Jalwa (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H9XJALWA/index.m3u8",
       "reason": "HTTP 403"
     },
     {
-      "name": "9X Jhakaas (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "9X Jhakaas (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "9X Tashan (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "9XM (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "24 News (576p)",
@@ -168,6 +148,11 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -237,11 +222,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -695,6 +675,16 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Namdhari TV (576p)",
+      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -1073,11 +1063,6 @@
       "name": "TV5 News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlTV5NEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "UP NOW (720p)",
-      "url": "http://45.122.122.61:8080/UPNOW/video.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Valam TV Dayro (576p)",
