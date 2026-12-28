@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 07:45 UTC",
-  "fingerprint": "68e484fb64dd7e60155225c930bb8f55",
-  "total": 1835,
-  "working": 1625,
-  "in_grace_period": 16,
-  "dead": 210,
-  "hd_channels": 647,
+  "updated_at": "2026-12-28 18:14 UTC",
+  "fingerprint": "b6e018e788870bc29f18421eebd4ee8b",
+  "total": 1842,
+  "working": 1628,
+  "in_grace_period": 15,
+  "dead": 214,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 87,
-      "hd": 44
+      "working": 86,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 146,
-      "working": 131,
-      "hd": 57
+      "total": 153,
+      "working": 139,
+      "hd": 60
     },
     "Gujarati": {
       "total": 47,
@@ -38,14 +38,14 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 715,
-      "working": 638,
-      "hd": 234
+      "total": 721,
+      "working": 641,
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -53,9 +53,9 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 147,
+      "total": 148,
       "working": 124,
-      "hd": 53
+      "hd": 52
     },
     "Marathi": {
       "total": 45,
@@ -88,18 +88,18 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 162,
-      "working": 140,
-      "hd": 67
+      "total": 165,
+      "working": 143,
+      "hd": 68
     },
     "Telugu": {
-      "total": 182,
-      "working": 160,
+      "total": 183,
+      "working": 161,
       "hd": 62
     },
     "Urdu": {
       "total": 21,
-      "working": 18,
+      "working": 19,
       "hd": 6
     }
   },
@@ -200,6 +200,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -233,6 +238,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -695,6 +705,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -763,6 +778,11 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -888,6 +908,11 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
@@ -1087,11 +1112,6 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Zainabia Channel",
-      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
