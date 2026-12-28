@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 21:07 UTC",
-  "fingerprint": "daca47a16f81c91512d964c1be8699f9",
-  "total": 1842,
-  "working": 1628,
-  "in_grace_period": 16,
-  "dead": 214,
-  "hd_channels": 645,
+  "updated_at": "2026-12-28 00:58 UTC",
+  "fingerprint": "067851dd9aee9e6bce8d61d57f5d5b5b",
+  "total": 1835,
+  "working": 1622,
+  "in_grace_period": 22,
+  "dead": 213,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -13,8 +13,8 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 101,
-      "working": 88,
+      "total": 100,
+      "working": 87,
       "hd": 43
     },
     "Bhojpuri": {
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 147,
-      "working": 132,
-      "hd": 58
+      "total": 146,
+      "working": 131,
+      "hd": 57
     },
     "Gujarati": {
       "total": 47,
@@ -38,9 +38,9 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 720,
-      "working": 639,
-      "hd": 232
+      "total": 715,
+      "working": 634,
+      "hd": 231
     },
     "Kannada": {
       "total": 70,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 124,
-      "hd": 52
+      "working": 125,
+      "hd": 53
     },
     "Marathi": {
-      "total": 46,
-      "working": 41,
-      "hd": 18
+      "total": 45,
+      "working": 40,
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -988,11 +988,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
