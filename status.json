@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 18:14 UTC",
-  "fingerprint": "b6e018e788870bc29f18421eebd4ee8b",
-  "total": 1842,
-  "working": 1628,
-  "in_grace_period": 15,
-  "dead": 214,
-  "hd_channels": 648,
+  "updated_at": "2026-12-29 01:56 UTC",
+  "fingerprint": "ac60096351be1a3b01b13af2516fa0c9",
+  "total": 1839,
+  "working": 1624,
+  "in_grace_period": 12,
+  "dead": 215,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 86,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 641,
+      "working": 639,
       "hd": 236
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 25
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 124,
-      "hd": 52
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 45,
@@ -69,11 +69,11 @@
     },
     "Odia": {
       "total": 33,
-      "working": 29,
+      "working": 28,
       "hd": 11
     },
     "Other": {
-      "total": 26,
+      "total": 23,
       "working": 20,
       "hd": 12
     },
@@ -200,11 +200,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -258,6 +253,11 @@
       "name": "CC NET (1080p)",
       "url": "https://live.skystream.in/live/ccnet7082/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "CCV (480p)",
@@ -363,21 +363,6 @@
       "name": "Fakt Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "FashionTV (576p)",
-      "url": "https://fta.ektv.in/live/144/144_0.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "FashionTV (576p)",
-      "url": "https://fta.ektv.in/live/332/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "FashionTV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "FashionTV (576p)",
@@ -640,6 +625,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "MBC TV (576p)",
+      "url": "https://samitaorigin.tangotv.in/MBCTV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
@@ -715,6 +705,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -778,11 +773,6 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -955,6 +945,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1003,6 +1003,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
