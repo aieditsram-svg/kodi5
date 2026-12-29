@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 09:00 UTC",
-  "fingerprint": "494e94eceec0951350c607c950899af1",
+  "updated_at": "2026-12-29 17:05 UTC",
+  "fingerprint": "4a7fa914f3f0e3dbc6a020e2444ffa42",
   "total": 1839,
   "working": 1623,
-  "in_grace_period": 17,
+  "in_grace_period": 67,
   "dead": 216,
   "hd_channels": 646,
   "languages": {
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 85,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -30,7 +30,7 @@
     "English": {
       "total": 153,
       "working": 139,
-      "hd": 60
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -173,6 +173,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Angel TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -700,11 +705,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -748,6 +748,11 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "News Nation 81 (1080p)",
+      "url": "https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News State UP & UK (576p)",
@@ -883,11 +888,6 @@
       "name": "Sai TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSAITV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sai TV",
-      "url": "https://account31.livebox.co.in/saitvhls/live.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sakshi TV (576p)",
@@ -1042,7 +1042,7 @@
     {
       "name": "Taaza TV (576p)",
       "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
