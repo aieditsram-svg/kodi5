@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 03:00 UTC",
-  "fingerprint": "dbe7379264c5dbab89b668c4add0e786",
+  "updated_at": "2026-12-30 10:29 UTC",
+  "fingerprint": "986a1d6b6ddec37adabee273f8a5ea52",
   "total": 1838,
   "working": 1619,
-  "in_grace_period": 12,
+  "in_grace_period": 9,
   "dead": 219,
-  "hd_channels": 642,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 85,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 721,
       "working": 638,
-      "hd": 233
+      "hd": 234
     },
     "Kannada": {
       "total": 70,
@@ -235,6 +235,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -267,6 +272,11 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "City Channel HD (1080p)",
+      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -462,7 +472,7 @@
     {
       "name": "HSTV (720p)",
       "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 504"
+      "reason": "TimeoutError"
     },
     {
       "name": "IBC 24 (576p)",
@@ -795,11 +805,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -1017,11 +1022,6 @@
     {
       "name": "SRK TV (1080p)",
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Steelbird Music (720p) [Not 24/7]",
-      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "HTTP 404"
     },
     {
