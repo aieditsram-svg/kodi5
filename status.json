@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 17:54 UTC",
-  "fingerprint": "d6d4c8e221996e52aabfe0f4a333b563",
+  "updated_at": "2026-12-30 23:06 UTC",
+  "fingerprint": "bde238588f2d6d08fdb1884259985a86",
   "total": 1838,
-  "working": 1618,
+  "working": 1620,
   "in_grace_period": 66,
-  "dead": 220,
-  "hd_channels": 648,
+  "dead": 218,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 45
+      "working": 85,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 636,
+      "working": 639,
       "hd": 237
     },
     "Kannada": {
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 26,
-      "hd": 11
+      "hd": 10
     },
     "Other": {
       "total": 23,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 183,
       "working": 161,
-      "hd": 63
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -142,7 +142,7 @@
     {
       "name": "ABN Andhra Jyoti (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "ABP Asmita (576p)",
@@ -152,7 +152,7 @@
     {
       "name": "AJ Net News (576p)",
       "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -233,11 +233,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -855,6 +850,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "R Plus (768p)",
+      "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -963,16 +963,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
