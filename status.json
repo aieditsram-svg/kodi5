@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 22:41 UTC",
-  "fingerprint": "7b336bc7cefb7cf4226242eeb86ae8a0",
-  "total": 1839,
-  "working": 1623,
-  "in_grace_period": 20,
-  "dead": 216,
-  "hd_channels": 645,
+  "updated_at": "2026-12-30 03:00 UTC",
+  "fingerprint": "dbe7379264c5dbab89b668c4add0e786",
+  "total": 1838,
+  "working": 1619,
+  "in_grace_period": 12,
+  "dead": 219,
+  "hd_channels": 642,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 153,
       "working": 138,
-      "hd": 58
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
-      "hd": 235
+      "working": 638,
+      "hd": 233
     },
     "Kannada": {
       "total": 70,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 123,
-      "hd": 51
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
-      "total": 45,
-      "working": 41,
-      "hd": 17
+      "total": 44,
+      "working": 40,
+      "hd": 16
     },
     "Nepali": {
       "total": 6,
@@ -462,7 +462,7 @@
     {
       "name": "HSTV (720p)",
       "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 504"
     },
     {
       "name": "IBC 24 (576p)",
@@ -795,6 +795,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -808,6 +813,11 @@
       "name": "Pratham News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Prime News (1080p)",
+      "url": "https://stream.ottlive.co.in/primenews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Prime News (576p)",
@@ -1007,6 +1017,11 @@
     {
       "name": "SRK TV (1080p)",
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Steelbird Music (720p) [Not 24/7]",
+      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "HTTP 404"
     },
     {
