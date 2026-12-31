@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31 11:34 UTC",
-  "fingerprint": "10466b94827c2f05991d1529e84e9e14",
+  "updated_at": "2026-12-31 18:58 UTC",
+  "fingerprint": "ecb774f5fadbf1901bad146383b67417",
   "total": 1838,
-  "working": 1623,
-  "in_grace_period": 24,
-  "dead": 215,
-  "hd_channels": 647,
+  "working": 1624,
+  "in_grace_period": 29,
+  "dead": 214,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 85,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 153,
-      "working": 139,
-      "hd": 60
+      "working": 138,
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 721,
       "working": 642,
-      "hd": 237
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 122,
-      "hd": 50
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -465,6 +465,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "HSTV (720p)",
+      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -547,11 +552,6 @@
     {
       "name": "KBC News (1080p)",
       "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Kerala Today TV (1080p)",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -715,6 +715,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -748,11 +753,6 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "News Nation 81 (1080p)",
-      "url": "https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News State UP & UK (576p)",
@@ -1003,11 +1003,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "SRK TV (1080p)",
-      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
