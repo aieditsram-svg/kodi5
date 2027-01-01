@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 00:04 UTC",
-  "fingerprint": "80a7411487f1c395d25bc16ce506c48b",
+  "updated_at": "2027-01-01 06:35 UTC",
+  "fingerprint": "bf3dbde13eeff97296671e36fa4cb765",
   "total": 1838,
-  "working": 1622,
-  "in_grace_period": 32,
-  "dead": 216,
+  "working": 1617,
+  "in_grace_period": 30,
+  "dead": 221,
   "hd_channels": 645,
   "languages": {
     "Assamese": {
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 84,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 153,
-      "working": 138,
-      "hd": 59
+      "working": 139,
+      "hd": 60
     },
     "Gujarati": {
       "total": 47,
@@ -39,22 +39,22 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 642,
+      "working": 639,
       "hd": 236
     },
     "Kannada": {
       "total": 70,
-      "working": 61,
-      "hd": 24
+      "working": 62,
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
-      "working": 3,
-      "hd": 2
+      "working": 2,
+      "hd": 1
     },
     "Malayalam": {
       "total": 148,
-      "working": 123,
+      "working": 121,
       "hd": 51
     },
     "Marathi": {
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 160,
       "working": 147,
-      "hd": 54
+      "hd": 53
     },
     "Santali": {
       "total": 2,
@@ -150,11 +150,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -195,11 +190,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Ayush TV (360p) [Not 24/7]",
-      "url": "https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
@@ -208,6 +198,11 @@
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Bansal News (720p)",
+      "url": "https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8",
+      "reason": "HTTP 401"
     },
     {
       "name": "Bansal News (576p)",
@@ -465,11 +460,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -552,6 +542,11 @@
     {
       "name": "KBC News (1080p)",
       "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "KCN Kasargod (576p)",
+      "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -715,6 +710,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -865,9 +865,24 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "RDX Goa (720p) [Geo-blocked]",
+      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+      "reason": "HTTP 401"
+    },
+    {
       "name": "Reporter TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlREPORTERTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Reporter TV (576p)",
+      "url": "https://segment.yuppcdn.net/050522/reporter/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Reporter TV (576p)",
+      "url": "https://yuppnimresmum.akamaized.net/050522/reporter/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+      "reason": "HTTP 404"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -960,6 +975,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1013,11 +1038,6 @@
       "name": "STV Haryana News (576p)",
       "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1107,6 +1127,11 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "VBC News (1080p)",
+      "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
       "reason": "HTTP 404"
     },
     {
