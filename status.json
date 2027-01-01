@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01 06:35 UTC",
-  "fingerprint": "bf3dbde13eeff97296671e36fa4cb765",
+  "updated_at": "2027-01-01 15:19 UTC",
+  "fingerprint": "c63772fcafd26c4ebd06549f7ce1eb88",
   "total": 1838,
-  "working": 1617,
-  "in_grace_period": 30,
-  "dead": 221,
-  "hd_channels": 645,
+  "working": 1616,
+  "in_grace_period": 12,
+  "dead": 222,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 84,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -30,7 +30,7 @@
     "English": {
       "total": 153,
       "working": 139,
-      "hd": 60
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 639,
-      "hd": 236
+      "working": 638,
+      "hd": 234
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 25
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 160,
       "working": 147,
-      "hd": 53
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -217,6 +217,11 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -408,6 +413,11 @@
       "name": "Goldmines Bollywood",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/tracks-v2a1/mono.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Goldmines Movies (576p)",
+      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Good News Today (720p)",
@@ -1033,11 +1043,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "STV Haryana News (576p)",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Suriyan TV (576p)",
