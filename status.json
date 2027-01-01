@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31 18:58 UTC",
-  "fingerprint": "ecb774f5fadbf1901bad146383b67417",
+  "updated_at": "2027-01-01 00:04 UTC",
+  "fingerprint": "80a7411487f1c395d25bc16ce506c48b",
   "total": 1838,
-  "working": 1624,
-  "in_grace_period": 29,
-  "dead": 214,
-  "hd_channels": 646,
+  "working": 1622,
+  "in_grace_period": 32,
+  "dead": 216,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 85,
+      "working": 84,
       "hd": 44
     },
     "Bhojpuri": {
@@ -45,7 +45,7 @@
     "Kannada": {
       "total": 70,
       "working": 61,
-      "hd": 25
+      "hd": 24
     },
     "Konkani": {
       "total": 3,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 183,
-      "working": 161,
+      "working": 160,
       "hd": 62
     },
     "Urdu": {
@@ -655,6 +655,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Metro TV (1080p)",
+      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
@@ -712,11 +717,6 @@
     {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -915,6 +915,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -1003,6 +1008,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "STV Haryana News (576p)",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
