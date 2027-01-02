@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02 02:15 UTC",
-  "fingerprint": "67ac6cf68ce2eb3d9538411323d69c0e",
+  "updated_at": "2027-01-02 09:13 UTC",
+  "fingerprint": "a3de64029a4ee7172ceac9ad19c6e28a",
   "total": 1838,
-  "working": 1615,
-  "in_grace_period": 6,
-  "dead": 223,
-  "hd_channels": 640,
+  "working": 1621,
+  "in_grace_period": 14,
+  "dead": 217,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 84,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 641,
-      "hd": 234
+      "working": 642,
+      "hd": 235
     },
     "Kannada": {
       "total": 70,
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 121,
+      "working": 122,
       "hd": 51
     },
     "Marathi": {
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 144,
-      "hd": 51
+      "working": 147,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 165,
-      "working": 143,
+      "working": 144,
       "hd": 68
     },
     "Telugu": {
@@ -217,11 +217,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -550,11 +545,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "KCN Kasargod (576p)",
-      "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -770,11 +760,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "One Paschima (400p)",
       "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
       "reason": "HTTP 404"
@@ -832,16 +817,6 @@
     {
       "name": "Public Music (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Punjabi Music HD (720p)",
-      "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Punjabi TV (720p)",
-      "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -988,11 +963,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shree Hazur Sahibji (720p)",
-      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
