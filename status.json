@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01 21:44 UTC",
-  "fingerprint": "60db5b16c75dad71f6a63fba53d08587",
+  "updated_at": "2027-01-02 02:15 UTC",
+  "fingerprint": "67ac6cf68ce2eb3d9538411323d69c0e",
   "total": 1838,
   "working": 1615,
-  "in_grace_period": 14,
+  "in_grace_period": 6,
   "dead": 223,
-  "hd_channels": 641,
+  "hd_channels": 640,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
+      "working": 641,
       "hd": 234
     },
     "Kannada": {
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 145,
-      "hd": 52
+      "working": 144,
+      "hd": 51
     },
     "Santali": {
       "total": 2,
@@ -288,11 +288,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -725,11 +720,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -1000,6 +990,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shree Hazur Sahibji (720p)",
+      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1073,6 +1068,11 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Taaza TV (576p)",
+      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
